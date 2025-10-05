@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+W:\SAT.SUN Training\STUDENT GRADE CALCULATION\.metadata\.plugins\org.eclipse.jdt.core
+2186899505.index
+1865797976.index
+996700402.index
